@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Chat and discuss mode">
+  <rect width="256" height="256" rx="56" fill="#1d2230"/>
+  <rect x="38" y="56" width="106" height="74" rx="24" fill="#4c8dff"/>
+  <path d="M64 128 L50 154 L90 128 Z" fill="#4c8dff"/>
+  <circle cx="68" cy="93" r="6" fill="#101627" opacity="0.6"/>
+  <circle cx="91" cy="93" r="6" fill="#101627" opacity="0.6"/>
+  <circle cx="114" cy="93" r="6" fill="#101627" opacity="0.6"/>
+  <rect x="94" y="112" width="118" height="82" rx="26" fill="#f5a623"/>
+  <path d="M188 192 L200 220 L160 192 Z" fill="#f5a623"/>
+  <path d="M126 153 L150 153" stroke="#2c1d05" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+  <path d="M126 172 L172 172" stroke="#2c1d05" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+</svg>

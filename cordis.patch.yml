@@ -1,0 +1,9 @@
+# chat-discuss-mode — Host plugin row.
+# `config.defaultMode` is used by every conversation that never ran /mode.
+# `config.promptDir` (optional) points at another directory of base.md /
+# chat.md / discuss.md; the default is this package's prompts/ folder.
+- insert:
+    - id: chat-discuss-mode
+      name: 'dsh-chat-discuss-mode'
+      config:
+        defaultMode: chat

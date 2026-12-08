@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chat / Discuss mode",
+    "description": "Pick a chat or discuss working mode for a conversation; the matching prompt block is appended to the shared base prompt and injected as a system-prompt section. Switching uses /mode or the picker in the New Session row and the composer.",
+    "detail": "docs/DETAIL.md"
+  }
+}
